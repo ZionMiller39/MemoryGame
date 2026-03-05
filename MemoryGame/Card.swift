@@ -1,8 +1,11 @@
-//
-//  Card.swift
-//  MemoryGame
-//
-//  Created by Zion Miller on 3/5/26.
-//
+import SwiftUI
 
-import Foundation
+struct Card: Identifiable, Equatable {
+    let id = UUID()
+
+    var isFaceUp: Bool = false
+    var isMatched: Bool = false
+
+    let content: String   // emoji
+    var position: CGFloat = 0
+}
